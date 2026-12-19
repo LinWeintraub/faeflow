@@ -1,0 +1,29 @@
+/* FAE FLOW public pages: privacy, terms, account deletion. Night forest, gold light, Hebrew right to left. */
+:root{color-scheme:dark;--bg:#0b160f;--card:rgba(20,42,32,.72);--line:rgba(232,200,119,.24);--ink:#f6efd9;--soft:#d9d2be;--dim:#a8a38f;--gold:#e8c877;--gold2:#f2d58a;--lav:#d9cdf0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg) radial-gradient(110% 70% at 70% -10%,#1d3a2a 0%,#0b160f 60%) no-repeat;color:var(--ink);font:17px/1.7 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+main{max-width:760px;margin:0 auto;padding:48px max(5vw,18px) 64px}
+h1,h2{font-family:Bellefair,"Times New Roman",serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(36px,6vw,48px);margin:8px 0 6px;text-shadow:0 0 22px rgba(255,214,120,.28)}
+h2{font-size:26px;color:var(--gold2);margin:36px 0 8px}
+p,li{color:var(--soft)}
+ul{padding-inline-start:20px}
+li{margin:4px 0}
+a{color:var(--gold2)}
+a:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+strong{color:var(--ink);font-weight:600}
+.brand{display:flex;align-items:center;gap:10px;color:var(--gold);letter-spacing:3px;font-size:14px;text-decoration:none}
+.brand i{width:14px;height:14px;border-radius:50%;background:#fff3cc;box-shadow:0 0 14px 5px rgba(255,220,140,.75)}
+.meta{color:var(--dim);font-size:15px;margin:0}
+.lead{font-size:19px;color:var(--ink)}
+.card{border:1px solid var(--line);border-radius:22px;background:var(--card);padding:18px 20px;margin:18px 0}
+.card p:first-child{margin-top:0}.card p:last-child{margin-bottom:0}
+.steps{counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:44px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font-size:15px}
+nav.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+nav.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card)}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
+footer a{color:var(--gold)}
+.mail{direction:ltr;unicode-bidi:isolate}
